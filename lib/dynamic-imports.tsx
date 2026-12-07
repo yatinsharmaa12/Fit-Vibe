@@ -1,4 +1,4 @@
-// Dynamic imports for heavy components to reduce initial bundle size
+ // Dynamic imports for heavy components to reduce initial bundle size
 import dynamic from 'next/dynamic';
 
 // Lazy load Three.js and framer-motion heavy components
